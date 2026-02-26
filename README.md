@@ -53,7 +53,7 @@ npm start
 
 ## Hosted URL
 
-Hosted URL will be added after deployment.
+**Live Demo:** [https://movie-explorer-isdmwu1b0-tushars-projects-dc282a08.vercel.app](https://movie-explorer-isdmwu1b0-tushars-projects-dc282a08.vercel.app)
 
 ## Technical Decisions & Tradeoffs
 
