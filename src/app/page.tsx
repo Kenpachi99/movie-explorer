@@ -32,7 +32,7 @@ export default function Home() {
     addRecentMovie({
       id: movie.id,
       title: movie.title,
-      posterPath: movie.poster_path,
+      poster_path: movie.poster_path,
     });
   };
 
@@ -134,9 +134,9 @@ export default function Home() {
                       className="flex-shrink-0 w-32 cursor-pointer hover:opacity-80 transition-opacity"
                     >
                       <div className="relative aspect-[2/3] bg-gray-700 rounded-lg overflow-hidden mb-2">
-                        {movie.posterPath ? (
+                        {movie.poster_path ? (
                           <Image
-                            src={`https://image.tmdb.org/t/p/w300${movie.posterPath}`}
+                            src={`https://image.tmdb.org/t/p/w300${movie.poster_path}`}
                             alt={movie.title}
                             fill
                             className="object-cover"

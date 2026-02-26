@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 export interface RecentMovie {
   id: number;
   title: string;
-  posterPath: string | null;
+  poster_path: string | null;
 }
 
 const STORAGE_KEY = "movie-explorer-recent";
